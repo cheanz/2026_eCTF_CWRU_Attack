@@ -1,0 +1,46 @@
+# .gitignore for eCTF Attack Tool
+
+# Rust
+/target/
+**/*.rs.bk
+Cargo.lock
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Results (comment out if you want to commit results)
+# results/**/*.json
+# results/**/*.csv
+# results/**/*.bin
+# results/**/*.txt
+results/logs/*
+results/crashes/*
+results/successful_exploits/*
+!results/*/.gitkeep
+
+# Target binaries (uncomment if they're sensitive)
+# target_binaries/*.elf
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Temporary files
+*.tmp
+*.temp
+*.log

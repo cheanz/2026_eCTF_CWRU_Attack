@@ -1,0 +1,29 @@
+# Target Configurations for eCTF 2026 Attacks
+
+targets:
+  # Example target configurations
+  - id: team01
+    serial_port: COM3  # Windows: COM3, Linux: /dev/ttyUSB0
+    ip: 192.168.1.100
+    firmware: target_binaries/team01.elf
+    notes: "Initial test target"
+  
+  - id: team02
+    serial_port: COM4
+    ip: 192.168.1.101
+    firmware: target_binaries/team02.elf
+    notes: "Uses custom protocol"
+  
+  - id: team03
+    serial_port: COM5
+    ip: 192.168.1.102
+    firmware: target_binaries/team03.elf
+    notes: "High security features"
+
+# Add more targets as needed
+# Format:
+#   - id: unique_identifier
+#     serial_port: COM port or /dev/ttyUSB device
+#     ip: IP address (if applicable)
+#     firmware: Path to ELF binary
+#     notes: Any relevant notes
